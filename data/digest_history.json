@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T08:36:40.346700+00:00",
+  "generated_at": "2026-11-29T08:12:11.965070+00:00",
   "models": {
     "Claude": [
       {
@@ -98,14 +98,6 @@
         "name": "Runcrate",
         "sources": [
           "awesome-free-llm-apis"
-        ]
-      },
-      {
-        "key_url": "https://docs.sambanova.ai/docs/en/models/rate-limits#free-tier",
-        "model": "DeepSeek",
-        "name": "SambaNova",
-        "sources": [
-          "FREE-LLM-API-Provider"
         ]
       },
       {
@@ -534,14 +526,6 @@
         "name": "OVH AI Endpoints (Free Alpha)",
         "sources": [
           "free-llm-api-resources"
-        ]
-      },
-      {
-        "key_url": "https://docs.sambanova.ai/docs/en/models/rate-limits#free-tier",
-        "model": "Llama",
-        "name": "SambaNova",
-        "sources": [
-          "FREE-LLM-API-Provider"
         ]
       }
     ],
