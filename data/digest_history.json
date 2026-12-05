@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T01:38:43.840136+00:00",
+  "generated_at": "2026-12-05T08:40:40.803861+00:00",
   "models": {
     "Claude": [
       {
@@ -69,7 +69,7 @@
         ]
       },
       {
-        "key_url": "https://app.gonkabroker.com/signup",
+        "key_url": "https://go.manifest.build/gonka-broker",
         "model": "DeepSeek",
         "name": "Gonka Broker",
         "sources": [
@@ -93,7 +93,7 @@
         ]
       },
       {
-        "key_url": "https://www.runcrate.ai/dashboard/api-keys",
+        "key_url": "https://go.manifest.build/runcrate",
         "model": "DeepSeek",
         "name": "Runcrate",
         "sources": [
@@ -151,7 +151,7 @@
         ]
       },
       {
-        "key_url": "https://open.bigmodel.cn/usercenter/apikeys",
+        "key_url": "https://go.manifest.build/z-ai-zhipu-ai",
         "model": "GLM",
         "name": "Z AI (Zhipu AI)",
         "sources": [
@@ -193,7 +193,7 @@
         ]
       },
       {
-        "key_url": "https://console.groq.com/keys",
+        "key_url": "https://go.manifest.build/groq",
         "model": "GPT / OpenAI",
         "name": "Groq",
         "sources": [
@@ -217,7 +217,7 @@
         ]
       },
       {
-        "key_url": "https://token.llm7.io",
+        "key_url": "https://go.manifest.build/llm7-io",
         "model": "GPT / OpenAI",
         "name": "LLM7.io",
         "sources": [
@@ -291,7 +291,7 @@
         ]
       },
       {
-        "key_url": "https://aistudio.google.com/app/apikey",
+        "key_url": "https://go.manifest.build/google-gemini",
         "model": "Gemini",
         "name": "Google Gemini",
         "sources": [
@@ -373,19 +373,19 @@
         ]
       },
       {
+        "key_url": "https://go.manifest.build/openrouter",
+        "model": "Gemma",
+        "name": "OpenRouter",
+        "sources": [
+          "awesome-free-llm-apis"
+        ]
+      },
+      {
         "key_url": "https://openrouter.ai",
         "model": "Gemma",
         "name": "OpenRouter",
         "sources": [
           "free-llm-api-resources"
-        ]
-      },
-      {
-        "key_url": "https://openrouter.ai/keys",
-        "model": "Gemma",
-        "name": "OpenRouter",
-        "sources": [
-          "awesome-free-llm-apis"
         ]
       },
       {
@@ -433,7 +433,7 @@
     ],
     "Llama": [
       {
-        "key_url": "https://www.aionlabs.ai/app/api-keys/",
+        "key_url": "https://go.manifest.build/aion-labs",
         "model": "Llama",
         "name": "Aion Labs",
         "sources": [
@@ -457,19 +457,19 @@
         ]
       },
       {
-        "key_url": "https://dash.cloudflare.com/profile/api-tokens",
-        "model": "Llama",
-        "name": "Cloudflare Workers AI",
-        "sources": [
-          "awesome-free-llm-apis"
-        ]
-      },
-      {
         "key_url": "https://developers.cloudflare.com/workers-ai",
         "model": "Llama",
         "name": "Cloudflare Workers AI",
         "sources": [
           "free-llm-api-resources"
+        ]
+      },
+      {
+        "key_url": "https://go.manifest.build/cloudflare-workers-ai",
+        "model": "Llama",
+        "name": "Cloudflare Workers AI",
+        "sources": [
+          "awesome-free-llm-apis"
         ]
       },
       {
@@ -613,7 +613,7 @@
         ]
       },
       {
-        "key_url": "https://console.axforge.ai/",
+        "key_url": "https://go.manifest.build/axforge",
         "model": "Qwen",
         "name": "AxForge",
         "sources": [
@@ -653,7 +653,7 @@
         ]
       },
       {
-        "key_url": "https://modelscope.cn/my/myaccesstoken",
+        "key_url": "https://go.manifest.build/modelscope",
         "model": "Qwen",
         "name": "ModelScope",
         "sources": [
@@ -677,7 +677,7 @@
         ]
       },
       {
-        "key_url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/",
+        "key_url": "https://go.manifest.build/ovhcloud-ai-endpoints",
         "model": "Qwen",
         "name": "OVHcloud AI Endpoints",
         "sources": [
@@ -697,17 +697,12 @@
   "urls": [
     "https://ai.google.dev/gemini-api/docs/pricing",
     "https://aistudio.google.com/",
-    "https://aistudio.google.com/app/apikey",
-    "https://app.gonkabroker.com/signup",
     "https://app.hyperbolic.xyz/",
     "https://build.nvidia.com/models",
     "https://console.anthropic.com/",
-    "https://console.axforge.ai/",
     "https://console.groq.com/",
     "https://console.groq.com/docs/rate-limits",
-    "https://console.groq.com/keys",
     "https://console.mistral.ai/",
-    "https://dash.cloudflare.com/profile/api-tokens",
     "https://developer.amd.com.cn/radeon/tokenfactory",
     "https://developers.cloudflare.com/workers-ai",
     "https://developers.cloudflare.com/workers-ai/platform/pricing",
@@ -722,18 +717,23 @@
     "https://github.com/SKT-AI/A.X-4.0/blob/main/apis/README.md",
     "https://github.com/bilibili/Index-Translate",
     "https://glhf.chat/",
+    "https://go.manifest.build/aion-labs",
+    "https://go.manifest.build/axforge",
+    "https://go.manifest.build/cloudflare-workers-ai",
+    "https://go.manifest.build/gonka-broker",
+    "https://go.manifest.build/google-gemini",
+    "https://go.manifest.build/groq",
+    "https://go.manifest.build/llm7-io",
+    "https://go.manifest.build/modelscope",
+    "https://go.manifest.build/openrouter",
+    "https://go.manifest.build/ovhcloud-ai-endpoints",
+    "https://go.manifest.build/runcrate",
+    "https://go.manifest.build/z-ai-zhipu-ai",
     "https://modelscope.cn/docs/model-service/API-Inference/limits",
-    "https://modelscope.cn/my/myaccesstoken",
-    "https://open.bigmodel.cn/usercenter/apikeys",
     "https://openrouter.ai/",
     "https://openrouter.ai/collections/free-models",
-    "https://openrouter.ai/keys",
-    "https://token.llm7.io/",
     "https://unify.ai/",
-    "https://www.aionlabs.ai/app/api-keys",
     "https://www.aionlabs.ai/docs/rate-limits",
-    "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog",
-    "https://www.runcrate.ai/dashboard/api-keys",
     "https://www.xfyun.cn/doc/spark/HTTP%E8%B0%83%E7%94%A8%E6%96%87%E6%A1%A3.html"
   ]
 }
