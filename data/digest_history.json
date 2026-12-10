@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T12:13:57.001569+00:00",
+  "generated_at": "2026-12-10T14:58:05.400039+00:00",
   "models": {
     "Claude": [
       {
@@ -563,14 +563,6 @@
         ]
       },
       {
-        "key_url": "https://docs.mistral.ai/admin/billing-usage/usage-limits",
-        "model": "Mistral",
-        "name": "Mistral",
-        "sources": [
-          "FREE-LLM-API-Provider"
-        ]
-      },
-      {
         "key_url": "https://build.nvidia.com/models",
         "model": "Mistral",
         "name": "Nvidia",
@@ -715,7 +707,6 @@
     "https://developers.cloudflare.com/workers-ai",
     "https://developers.cloudflare.com/workers-ai/platform/pricing",
     "https://docs.lambdalabs.com/on-demand-cloud/using-the-lambda-chat-completions-api",
-    "https://docs.mistral.ai/admin/billing-usage/usage-limits",
     "https://docs.sambanova.ai/docs/en/models/rate-limits",
     "https://docs.siliconflow.cn/docs/userguide/faqs/rate-limit-and-upgradation",
     "https://docs.volcengine.com/docs/coze/button-subscription-package-upgrade?lang=zh",
