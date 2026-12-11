@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T14:58:05.400039+00:00",
+  "generated_at": "2026-12-11T15:59:01.565454+00:00",
   "models": {
     "Claude": [
       {
@@ -21,7 +21,7 @@
       {
         "key_url": "https://github.com/CYBIRD-D/LLM-API-Price-Tracker",
         "model": "Claude",
-        "name": "LLM API Pricing — 2026-12-07",
+        "name": "LLM API Pricing — 2026-12-11",
         "sources": [
           "FREE-LLM-API-Provider"
         ]
@@ -79,7 +79,7 @@
       {
         "key_url": "https://github.com/CYBIRD-D/LLM-API-Price-Tracker",
         "model": "DeepSeek",
-        "name": "LLM API Pricing — 2026-12-07",
+        "name": "LLM API Pricing — 2026-12-11",
         "sources": [
           "FREE-LLM-API-Provider"
         ]
@@ -137,7 +137,7 @@
       {
         "key_url": "https://github.com/CYBIRD-D/LLM-API-Price-Tracker",
         "model": "GLM",
-        "name": "LLM API Pricing — 2026-12-07",
+        "name": "LLM API Pricing — 2026-12-11",
         "sources": [
           "FREE-LLM-API-Provider"
         ]
@@ -211,7 +211,7 @@
       {
         "key_url": "https://github.com/CYBIRD-D/LLM-API-Price-Tracker",
         "model": "GPT / OpenAI",
-        "name": "LLM API Pricing — 2026-12-07",
+        "name": "LLM API Pricing — 2026-12-11",
         "sources": [
           "FREE-LLM-API-Provider"
         ]
@@ -254,6 +254,14 @@
         "name": "Unify",
         "sources": [
           "free-llm-api-resources"
+        ]
+      },
+      {
+        "key_url": "https://go.manifest.build/vaaya",
+        "model": "GPT / OpenAI",
+        "name": "Vaaya",
+        "sources": [
+          "awesome-free-llm-apis"
         ]
       },
       {
@@ -309,7 +317,7 @@
       {
         "key_url": "https://github.com/CYBIRD-D/LLM-API-Price-Tracker",
         "model": "Gemini",
-        "name": "LLM API Pricing — 2026-12-07",
+        "name": "LLM API Pricing — 2026-12-11",
         "sources": [
           "FREE-LLM-API-Provider"
         ]
@@ -409,7 +417,7 @@
       {
         "key_url": "https://github.com/CYBIRD-D/LLM-API-Price-Tracker",
         "model": "Kimi",
-        "name": "LLM API Pricing — 2026-12-07",
+        "name": "LLM API Pricing — 2026-12-11",
         "sources": [
           "FREE-LLM-API-Provider"
         ]
@@ -549,7 +557,7 @@
       {
         "key_url": "https://github.com/CYBIRD-D/LLM-API-Price-Tracker",
         "model": "Mistral",
-        "name": "LLM API Pricing — 2026-12-07",
+        "name": "LLM API Pricing — 2026-12-11",
         "sources": [
           "FREE-LLM-API-Provider"
         ]
@@ -647,7 +655,7 @@
       {
         "key_url": "https://github.com/CYBIRD-D/LLM-API-Price-Tracker",
         "model": "Qwen",
-        "name": "LLM API Pricing — 2026-12-07",
+        "name": "LLM API Pricing — 2026-12-11",
         "sources": [
           "FREE-LLM-API-Provider"
         ]
@@ -728,6 +736,7 @@
     "https://go.manifest.build/openrouter",
     "https://go.manifest.build/ovhcloud-ai-endpoints",
     "https://go.manifest.build/runcrate",
+    "https://go.manifest.build/vaaya",
     "https://go.manifest.build/z-ai-zhipu-ai",
     "https://modelscope.cn/docs/model-service/API-Inference/limits",
     "https://openrouter.ai/",
