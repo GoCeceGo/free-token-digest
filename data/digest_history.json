@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T06:05:51.739941+00:00",
+  "generated_at": "2026-12-19T05:51:56.451482+00:00",
   "models": {
     "Claude": [
       {
@@ -357,6 +357,14 @@
         ]
       },
       {
+        "key_url": "https://go.manifest.build/cl-d",
+        "model": "Gemma",
+        "name": "CLōD",
+        "sources": [
+          "awesome-free-llm-apis"
+        ]
+      },
+      {
         "key_url": "https://ai.google.dev/gemini-api/docs/pricing",
         "model": "Gemma",
         "name": "Google Gemini / Gemma 4",
@@ -370,6 +378,14 @@
         "name": "Groq",
         "sources": [
           "free-llm-api-resources"
+        ]
+      },
+      {
+        "key_url": "https://go.manifest.build/inpherio",
+        "model": "Gemma",
+        "name": "Inpherio",
+        "sources": [
+          "awesome-free-llm-apis"
         ]
       },
       {
@@ -645,14 +661,6 @@
         ]
       },
       {
-        "key_url": "https://go.manifest.build/inpherio",
-        "model": "Qwen",
-        "name": "Inpherio",
-        "sources": [
-          "awesome-free-llm-apis"
-        ]
-      },
-      {
         "key_url": "https://github.com/CYBIRD-D/LLM-API-Price-Tracker",
         "model": "Qwen",
         "name": "LLM API Pricing — 2026-12-14",
@@ -726,6 +734,7 @@
     "https://glhf.chat/",
     "https://go.manifest.build/aion-labs",
     "https://go.manifest.build/axforge",
+    "https://go.manifest.build/cl-d",
     "https://go.manifest.build/cloudflare-workers-ai",
     "https://go.manifest.build/gonka-broker",
     "https://go.manifest.build/google-gemini",
