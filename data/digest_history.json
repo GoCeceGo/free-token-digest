@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T07:16:38.058485+00:00",
+  "generated_at": "2026-12-26T06:54:26.168262+00:00",
   "models": {
     "Claude": [
       {
@@ -21,7 +21,7 @@
       {
         "key_url": "https://github.com/CYBIRD-D/LLM-API-Price-Tracker",
         "model": "Claude",
-        "name": "LLM API Pricing — 2026-12-19",
+        "name": "LLM API Pricing — 2026-12-26",
         "sources": [
           "FREE-LLM-API-Provider"
         ]
@@ -79,7 +79,7 @@
       {
         "key_url": "https://github.com/CYBIRD-D/LLM-API-Price-Tracker",
         "model": "DeepSeek",
-        "name": "LLM API Pricing — 2026-12-19",
+        "name": "LLM API Pricing — 2026-12-26",
         "sources": [
           "FREE-LLM-API-Provider"
         ]
@@ -137,7 +137,7 @@
       {
         "key_url": "https://github.com/CYBIRD-D/LLM-API-Price-Tracker",
         "model": "GLM",
-        "name": "LLM API Pricing — 2026-12-19",
+        "name": "LLM API Pricing — 2026-12-26",
         "sources": [
           "FREE-LLM-API-Provider"
         ]
@@ -211,7 +211,7 @@
       {
         "key_url": "https://github.com/CYBIRD-D/LLM-API-Price-Tracker",
         "model": "GPT / OpenAI",
-        "name": "LLM API Pricing — 2026-12-19",
+        "name": "LLM API Pricing — 2026-12-26",
         "sources": [
           "FREE-LLM-API-Provider"
         ]
@@ -317,7 +317,7 @@
       {
         "key_url": "https://github.com/CYBIRD-D/LLM-API-Price-Tracker",
         "model": "Gemini",
-        "name": "LLM API Pricing — 2026-12-19",
+        "name": "LLM API Pricing — 2026-12-26",
         "sources": [
           "FREE-LLM-API-Provider"
         ]
@@ -433,7 +433,7 @@
       {
         "key_url": "https://github.com/CYBIRD-D/LLM-API-Price-Tracker",
         "model": "Kimi",
-        "name": "LLM API Pricing — 2026-12-19",
+        "name": "LLM API Pricing — 2026-12-26",
         "sources": [
           "FREE-LLM-API-Provider"
         ]
@@ -573,7 +573,7 @@
       {
         "key_url": "https://github.com/CYBIRD-D/LLM-API-Price-Tracker",
         "model": "Mistral",
-        "name": "LLM API Pricing — 2026-12-19",
+        "name": "LLM API Pricing — 2026-12-26",
         "sources": [
           "FREE-LLM-API-Provider"
         ]
@@ -663,7 +663,7 @@
       {
         "key_url": "https://github.com/CYBIRD-D/LLM-API-Price-Tracker",
         "model": "Qwen",
-        "name": "LLM API Pricing — 2026-12-19",
+        "name": "LLM API Pricing — 2026-12-26",
         "sources": [
           "FREE-LLM-API-Provider"
         ]
