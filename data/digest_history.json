@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T07:36:05.556484+00:00",
+  "generated_at": "2027-01-01T07:48:39.683556+00:00",
   "models": {
     "Claude": [
       {
@@ -463,6 +463,14 @@
         ]
       },
       {
+        "key_url": "https://go.manifest.build/nvidia-nim",
+        "model": "Kimi",
+        "name": "NVIDIA NIM",
+        "sources": [
+          "awesome-free-llm-apis"
+        ]
+      },
+      {
         "key_url": "https://docs.volcengine.com/docs/coze/button-subscription-package-upgrade?lang=zh",
         "model": "Kimi",
         "name": "扣子（Coze）",
@@ -769,6 +777,7 @@
     "https://go.manifest.build/inpherio",
     "https://go.manifest.build/llm7-io",
     "https://go.manifest.build/modelscope",
+    "https://go.manifest.build/nvidia-nim",
     "https://go.manifest.build/openrouter",
     "https://go.manifest.build/ovhcloud-ai-endpoints",
     "https://go.manifest.build/runcrate",
